@@ -65,13 +65,49 @@ Desenvolvimento iterativo a partir de requisitos operacionais, revisão de uma p
 
 Durante a apresentação, foram discutidas limitações de créditos para análise de reuniões e o reaproveitamento de pautas estruturadas por um agente externo, reduzindo a necessidade de novas chamadas de IA na Central. A integração completa continua condicionada à configuração do ambiente.
 
-## Evolução orientada a resultados
+## Roadmap de evolução — alinhamento de 28/11/2026
 
-Direcionamentos discutidos, não novas funcionalidades concluídas:
+**Situação: próxima versão em desenvolvimento; entrega ainda não verificada.**
 
-- Painéis por área, com foco no progresso dos entregáveis e não apenas na contagem de tarefas.
-- Refinamento da visão de conclusão dos projetos, resultados e impedimentos que exigem intervenção.
-- Acompanhamento entre reuniões, com responsáveis, demandas concluídas e pendentes.
-- Agente para reuniões autorizadas e integração futura com a central de demandas de WhatsApp, preservando governança e rastreabilidade.
-- Prioridade de validar o uso cotidiano com o time antes de ampliar funcionalidades.
+### Painel executivo orientado a resultados
+
+*Direcionamento da liderança.* Mostrar gráficos e percentuais de entregáveis concluídos por área, progresso dos projetos, o que falta e os impedimentos que exigem intervenção. Manter a tabela detalhada para análise operacional, sem colocá-la no centro da visão executiva.
+
+### Painéis por área, não por nomes
+
+*Direcionamento da liderança.* Organizar painéis conforme áreas e lideranças, em vez de fixá-los em pessoas específicas. Consolidar na visão executiva as áreas que respondem diretamente à direção.
+
+### Progresso dos projetos
+
+*Direcionamento da liderança.* Evidenciar o percentual de conclusão, as entregas restantes e os bloqueios. Diferenciar tarefas realizadas de entregáveis efetivamente concluídos e resultados disponíveis para uso.
+
+### Checklist de continuidade das reuniões
+
+*Direcionamento da liderança.* Criar uma visão objetiva da reunião anterior, com data, combinados, responsáveis, itens resolvidos, em andamento e pendentes, para apoiar a próxima reunião.
+
+### Agente dedicado às reuniões
+
+*Direcionamento da liderança.* Criar um agente corporativo dedicado a participar apenas de reuniões autorizadas, extrair pautas e alimentar a central, inclusive propondo atualizações de tarefas anteriores conforme evidências. A forma de publicação automática precisa ser conciliada com a revisão humana já prevista no sistema.
+
+### Biblioteca de skills reutilizáveis
+
+*Direcionamento da liderança.* Adicionar uma seção de navegação para registrar skills, finalidade, motivo da criação e arquivo instalável, permitindo reutilização por novos integrantes. Identificar autoria, área, uso e status; avaliar periodicamente as skills pouco utilizadas, como evolução sugerida na apresentação do catálogo.
+
+### Prioridade e redução de redundância
+
+*Ajuste discutido com a gestão.* Definir critérios operacionais de prioridade com base na urgência comunicada, prazos e projetos. Quando não estiver clara, permitir consulta à liderança. Reduzir a repetição de indicadores de aprovação em múltiplas telas.
+
+### Tratamento de gargalos
+
+*Ajuste discutido com a gestão.* Complementar a identificação e validação de gargalos com registro da solução, ação necessária e pessoa ou área responsável pelo tratamento; preservar acompanhamento até resolução.
+
+### Integração com a central de demandas
+
+*Evolução proposta e autorizada.* Conectar demandas e evidências de conversas corporativas e reuniões autorizadas à gestão de execução, evitando registros duplicados e preservando permissões e rastreabilidade.
+
+### Adoção e validação com usuários
+
+*Direcionamento da liderança.* Priorizar tornar o sistema funcional no cotidiano de toda a equipe antes de ampliar o escopo com novas abas. Validar fluxos com quem executa, revisar os ajustes com a gestão e obter validação antes de integrar ao ambiente corporativo.
+
+A visão executiva deve priorizar resultados, percentuais de entregáveis e impedimentos. Critérios de cálculo e publicação automática precisam de validação; o sistema atual prevê revisão humana antes da publicação. A transcrição interna e dados reais não são publicados.
 
