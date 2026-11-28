@@ -16,4 +16,8 @@ Portfólio profissional dedicado a inteligência artificial aplicada aos negóci
 
 Cada projeto possui uma página independente, com identidade visual compartilhada e demonstrações práticas. A demonstração pública da central utiliza dados fictícios e não acessa integrações reais.
 
+## Confidencialidade e identidade visual
+
+Os projetos apresentados são estudos de caso de soluções desenvolvidas para necessidades reais de uma empresa. Para preservar a confidencialidade, as capas, interfaces ilustrativas e demonstrações públicas foram adaptadas à identidade visual deste portfólio, com nomes genéricos e dados fictícios. Não reproduzem necessariamente o design, as cores ou as telas dos sistemas originais. As funcionalidades implementadas e as evoluções propostas são identificadas na descrição de cada projeto; as ilustrações não comprovam resultados ou funcionalidades em produção.
+
 [GitHub](https://github.com/JeniMelo) · [LinkedIn](https://www.linkedin.com/in/jenifer-barbosa-08682b413/)
