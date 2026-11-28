@@ -58,3 +58,20 @@ Google Calendar/Docs, Claude e sincronização semanal dependem de permissões, 
 Estudo de caso baseado na documentação fornecida; sem acesso independente ao código ou ao ambiente real. Exemplos visuais são ilustrativos e não exibem dados de clientes.
 
 [Ver página do projeto](https://jenimelo.github.io/portfolio-ia-e-operacoes/central-de-execucao/)
+
+## Minha contribuição e validação com a liderança
+
+Desenvolvimento iterativo a partir de requisitos operacionais, revisão de uma primeira versão após feedback e construção incremental de um núcleo funcional. Apresentação das funcionalidades à liderança, que reconheceu o avanço do projeto e solicitou ajustes orientados à utilização diária por toda a equipe.
+
+Durante a apresentação, foram discutidas limitações de créditos para análise de reuniões e o reaproveitamento de pautas estruturadas por um agente externo, reduzindo a necessidade de novas chamadas de IA na Central. A integração completa continua condicionada à configuração do ambiente.
+
+## Evolução orientada a resultados
+
+Direcionamentos discutidos, não novas funcionalidades concluídas:
+
+- Painéis por área, com foco no progresso dos entregáveis e não apenas na contagem de tarefas.
+- Refinamento da visão de conclusão dos projetos, resultados e impedimentos que exigem intervenção.
+- Acompanhamento entre reuniões, com responsáveis, demandas concluídas e pendentes.
+- Agente para reuniões autorizadas e integração futura com a central de demandas de WhatsApp, preservando governança e rastreabilidade.
+- Prioridade de validar o uso cotidiano com o time antes de ampliar funcionalidades.
+
