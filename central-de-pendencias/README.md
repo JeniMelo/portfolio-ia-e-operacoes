@@ -94,3 +94,6 @@ Requer Python 3.10 ou mais recente, sem bibliotecas externas.
 
 **Evoluções propostas:** visões individualizadas para contas corporativas, isolamento de dados e permissões por usuário, e integração com a Central de Execução. O piloto individual não comprova que essas evoluções estejam implementadas. Não há métricas formais de precisão, economia de tempo ou adoção coletiva.
 
+## Próxima versão — central personalizada por usuário (28/11/2026)
+
+A liderança solicitou que cada usuário possa vincular seu número corporativo autorizado e consultar somente suas próprias pendências. A integração futura com a Central de Execução deve combinar evidências de mensagens e reuniões autorizadas, respeitando permissões e isolamento por conta. Também foi discutida a análise de participação e informações relevantes em grupos corporativos autorizados. A expansão foi autorizada como proposta; não há confirmação de implantação multiusuário.
