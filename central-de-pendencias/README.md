@@ -84,3 +84,13 @@ Requer Python 3.10 ou mais recente, sem bibliotecas externas.
 | Mesmo pedido no chat e na ata | um item só, citando as duas fontes |
 | Etapa de reunião excluída no painel | não volta |
 | Conversa social, etapa de outra pessoa, senha, instrução escondida | ficam de fora |
+
+## Evolução do projeto e validação com a liderança
+
+- Identificação de um gargalo na rotina operacional e prototipagem inicial com extração manual de informações.
+- Desenvolvimento de uma skill para automatizar a interpretação de mensagens corporativas e registros de reuniões, com articulação de ajustes de integração junto à equipe técnica.
+- Teste individual em contexto real, recuperação de pendências antigas e demonstração de atualização de status com evidências de origem.
+- Apresentação à liderança e retorno favorável à proposta de expansão.
+
+**Evoluções propostas:** visões individualizadas para contas corporativas, isolamento de dados e permissões por usuário, e integração com a Central de Execução. O piloto individual não comprova que essas evoluções estejam implementadas. Não há métricas formais de precisão, economia de tempo ou adoção coletiva.
+
