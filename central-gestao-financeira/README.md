@@ -1,4 +1,4 @@
-# Central de Gestão Financeira Operacional
+# Central de Gestão Financeira
 
 Sistema web de gestão operacional da inadimplência, negociação, suspensão de acesso, cancelamentos e distratos, com indicadores financeiros consistentes e visão executiva.
 
