@@ -7,3 +7,8 @@
 .project-cover{padding:clamp(16px,4vw,32px);color:#f5eaf0;background:#29242b;display:flex;flex-direction:column;justify-content:center;gap:12px}.project-cover strong{font-size:clamp(16px,2.6vw,24px)}.cover-items{display:flex;gap:8px;flex-wrap:wrap}.cover-items span{background:#40333c;border:1px solid #6f5361;border-radius:8px;padding:8px 12px;font-size:14px}
 .project-page header{padding:32px 0 20px}.project-page section:first-of-type{border-top:none;padding-top:0}.project-page section:first-of-type h1{font-size:clamp(32px,5vw,52px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 20px}.project-page iframe{max-width:100%}.breadcrumb{display:inline-block;text-decoration:none}.project-page footer{border-top:1px solid #e5d9dd}.project-page video{object-fit:contain}nav strong a{text-decoration:none;color:inherit}.next-project{margin-top:28px;padding:24px;background:#f3e6eb;border-radius:12px}figcaption{font-size:14px;color:#655c65}
 @media(max-width:600px){main,nav,footer{padding:18px}header{padding:36px 0}.card{padding:18px}.project-info{padding:20px}nav a{margin-left:0;margin-right:12px}}
+
+/* A capa tem dimensões proporcionais ao cartão, independentemente dos atributos da imagem. */
+.project-card>.project-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;flex:0 0 auto;overflow:hidden;margin:0;background:#111624}
+.project-card>.project-thumb>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;border-radius:0;background:transparent;margin:0}
+.project-card>.project-info{min-width:0}
